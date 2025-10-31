@@ -1,0 +1,53 @@
+#HTML
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Quadro maluco</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='main.css'>
+    <script src='main.js'></script>
+</head>
+<body>
+
+ <p class="linha1">1</p>
+ <p class="linha2">2</p>
+ <p class="linha3">3</p>
+ <p class="linha4">4</p>
+ <p class="linha5">5</p>   
+ <p class="linha6">6</p>
+</body>
+
+</html>
+
+#Junto com CSS
+body{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: chocolate;
+    gap: 20px;
+    margin: 0;
+}
+
+p {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 200px;
+  height: 200px;
+  color:black;
+  font-size: 40px;
+  font-weight:bold;
+  border-radius: 10px;
+}
+
+.linha1{background-color: #5e5ce9;}
+.linha2{background-color: green;}
+.linha3{background-color: red;}
+.linha4{background-color: yellow;}
+.linha5{background-color: brown;}
+.linha6{background-color: rosybrown;}
